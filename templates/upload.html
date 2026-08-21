@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card card-custom shadow p-4">
+            <h3 class="mb-4 text-center" style="color: var(--brand-gold);">Add Product to Tremmirah360</h3>
+            <form method="POST" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <label class="form-label">Product Name / Style</label>
+                    <input type="text" class="form-control bg-dark text-light border-secondary" name="title" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Price (GH₵)</label>
+                    <input type="number" step="0.01" class="form-control bg-dark text-light border-secondary" name="price" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Store / Boutique Name</label>
+                    <input type="text" class="form-control bg-dark text-light border-secondary" name="seller" value="Tremmirah360 Armoire" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Description</label>
+                    <textarea class="form-control bg-dark text-light border-secondary" name="description" rows="3" required></textarea>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Product Image</label>
+                    <input type="file" class="form-control bg-dark text-light border-secondary" name="image" accept="image/*" required>
+                </div>
+                <button type="submit" class="btn btn-gold w-100 py-2">Publish to Storefront</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

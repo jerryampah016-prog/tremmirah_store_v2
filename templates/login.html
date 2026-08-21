@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <div class="card card-custom shadow p-4">
+            <h3 class="mb-4 text-center" style="color: var(--brand-gold);">Admin Portal</h3>
+            <p class="text-center text-muted small mb-4">Restricted access for Tremmirah360 management only.</p>
+            <form method="POST">
+                <div class="mb-3">
+                    <label class="form-label">Admin Username</label>
+                    <input type="text" class="form-control bg-dark text-light border-secondary" name="username" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Password</label>
+                    <input type="password" class="form-control bg-dark text-light border-secondary" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-gold w-100 py-2 mt-2">Log In as Admin</button>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
