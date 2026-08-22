@@ -3,8 +3,8 @@
 <div class="container mt-5" style="max-width: 400px;">
     <h2 class="mb-4 text-center">Admin Login</h2>
 
-    <!-- Flash messages for errors/success -->
-    with messages = get_flashed_messages(with_categories=true)
+    <!-- Flash messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
       {% if messages %}
         {% for category, message in messages %}
           <div class="alert alert-{{ category }}">{{ message }}</div>
